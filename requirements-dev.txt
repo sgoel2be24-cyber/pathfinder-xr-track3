@@ -1,0 +1,3 @@
+# Only for the development tools in tools/ (data download, degradation, evaluation).
+numpy>=1.23
+pandas>=1.5
